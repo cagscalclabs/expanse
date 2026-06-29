@@ -13,10 +13,6 @@ void net_init(void)
 {
 }
 
-void net_poll(void)
-{
-}
-
 void net_cleanup(void)
 {
 }
